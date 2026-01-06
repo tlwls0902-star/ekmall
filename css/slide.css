@@ -1,0 +1,62 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.partner {
+    width: 1200px;
+    margin: 40px auto 50px auto;
+}
+
+.ptitle {
+    display: flex;
+    justify-content: center;
+    color: #f84e51;
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 25px;
+}
+
+.ptitle p {
+    color: black;
+    padding-left: 6px;
+}
+
+.ptitle .slide {
+    width: 1200px;
+    height: 90px;
+    position: relative;
+    border-top: 1px solid #dfdfdf;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+.slide .swiper-slide {
+    padding-top: 22px;
+    text-align: center;
+}
+
+.slide .swiper-slide img {
+    height: 44px;
+}
+
+.partner .sw-next {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    z-index: 9;
+    transform: translateY(-50%);
+}
+
+.partner .sw-prev {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 9;
+    transform: translateY(-50%);
+}

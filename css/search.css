@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.search-section{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.searchtap{
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.tap {
+    width: 328px;
+    height: 46px;
+    border: 1px solid #dedede;
+    border-right: none;
+    padding: 7px 5px 8px 10px;
+    float: left;
+}
+.tap:focus{
+    outline: none;
+}
+
+.sbutton {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #dedede;
+    background-color: white;
+    transition: all .4s;
+    float: left;
+}
+
+.sbutton:hover {
+    border: 1px solid black;
+}

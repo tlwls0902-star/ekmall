@@ -1,0 +1,76 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ .topmenu {
+    width: 1905px;
+    background-color: #000;
+    
+} 
+.tpminner{
+    width: 1200px;
+    margin: 0 auto;
+    text-align: right;
+    display: flex;
+}
+
+.tpminner a{
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 12px 13px;
+    line-height: 40px;
+}
+
+.search {
+    background-color: white;
+    width: 40px;
+    height: 40px;
+}
+
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav>ul {
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+}
+
+nav>ul>li {
+    width: 25%;
+    text-align: center;
+}
+
+nav>ul>li li {
+    opacity: 0;
+    visibility: hidden;
+}
+
+nav>ul:hover>li li {
+    opacity: 1;
+    visibility: visible;
+}
+
+nav>ul ul {
+    position: absolute;
+}
+
+/* 이 값을 안 주면 자식 li들의 크기가 포함돼서 두번째 ul 한테는 무조건 position: absolute 준다고 생각하면 됨 */
+
+nav>ul ul>li>a {
+    width: 250px;
+    display: block;
+    text-align: center;
+}

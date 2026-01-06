@@ -1,0 +1,148 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrap {
+    width: 1905px;
+}
+
+.fttop {
+    width: 1200px;
+    display: block;
+    margin: 0 auto;
+    height: 242px;
+}
+
+.topinner {
+    display: flex;
+    border-top: 1px solid #eee;
+}
+
+.service {
+    width: 437px;
+    height: 241px;
+    margin-left: 43px;
+    text-align: center;
+}
+
+.service>div:nth-child(1) {
+    display: flex;
+    justify-content: center;
+    padding: 34px 0 44px 0;
+    margin: 0 auto;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.service .cc span {
+    margin: 0 6px;
+    color: #777;
+}
+
+.service div:nth-child(2) {
+    font-size: 13px;
+    font-weight: 700;
+    color: #777;
+}
+
+.service div:nth-child(3) {
+    margin: 5px 0 35px 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.service div:nth-child(4),
+.service div:nth-child(5) {
+    font-size: 12px;
+    color: #9a9ca0;
+}
+
+
+ul {
+    list-style: none;
+    display: flex;
+
+}
+
+ul li {
+    width: 240px;
+    height: 241px;
+    padding-top: 79px;
+    border-left: 1px solid #eee;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: #777;
+}
+
+
+ul li > a {
+    display: block;
+    margin: 10px 22px;
+    color: #000;
+}
+
+ul li:hover > a{
+    color: red;
+    transition: all 1s;
+}
+
+.ftinfo {
+    width: 1905px;
+    background-color: lightgrey;
+}
+
+.infoinner {
+    width: 1200px;
+    display: block;
+    display: flex;
+    margin: 0 auto;
+    line-height: 52px;
+}
+
+a {
+    text-decoration: none;
+    color: #393939;
+    font-size: 14px;
+
+}
+
+.ftbtm{
+    width: 1905px;
+    margin: 0 352px;
+}
+.btminner {
+    width: 1200px;
+    height: 168px;
+    display: flex;
+    position: relative;
+
+}
+
+.ftleft {
+    margin: 34px 0 101px 41px;
+}
+
+.ftmid {
+    margin: 34px 44px;
+    color: #5d5d5d;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.copy {
+    display: flex;
+}
+
+.copy span {
+    color: darkcyan;
+}
+
+.ftright {
+    position: absolute;
+    right: 0; bottom: 38px;
+}

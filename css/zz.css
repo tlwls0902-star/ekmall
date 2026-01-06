@@ -1,0 +1,151 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    color: inherit;
+}
+
+.wrap {
+    width: 1200px;
+    height: 700px;
+    margin: 0 auto;
+    display: flex
+}
+
+header {
+    width: 200px;
+    height: 700px;
+}
+
+.logo {
+    width: 200px;
+    text-align: center;
+    line-height: 150px;
+    font-size: 3rem;
+    font-weight: 700;
+    background-color: lemonchiffon;
+}
+
+.logo a {
+    width: 200px;
+    height: 150px;
+    display: block;
+    text-decoration: none;
+}
+
+.logo:hover a {
+    background-color: lemonchiffon;
+}
+
+/* border값을 주지 않고 padding값을 주고 거기에 bcc를 줘서 색상을 넣는 방법도 있음 */
+.menu {
+    width: 200px;
+    /* height: 200px;/ */
+    background-color: rgb(153, 228, 153);
+    border: 5px solid rgb(45, 97, 45);
+    text-align: center;
+
+
+}
+
+ul>li {
+    height: 25%;
+    text-align: center;
+    line-height: 50px;
+    list-style: none;
+
+}
+
+ul li a {
+    width: 200px;
+    height: 100%;
+    display: block;
+    text-decoration: none;
+}
+
+ul li:hover a {
+    background-color: rgb(42, 58, 45);
+    color: black;
+}
+
+.menu li ul{
+    /* opacity: 0;
+    visibility: hidden; */
+    background-color: yellowgreen;
+    display: none;
+    
+}
+
+.menu > li:hover ul{
+    display: block;
+    /* opacity: 1;
+    visibility: visible; */
+} 
+
+.slide {
+    width: 900px;
+    background-color: rgb(183, 201, 162);
+    font-size: 3rem;
+    text-align: center;
+    line-height: 400px;
+}
+
+.gnb {
+    width: 900px;
+    height: 200px;
+    display: flex;
+}
+
+.gnb div {
+    width: 300px;
+    line-height: 200px;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.notice {
+    background-color: rgb(173, 206, 158);
+}
+
+.gallery {
+    background-color: rgb(60, 124, 74);
+}
+
+.banner {
+    background-color: rgb(176, 221, 176);
+}
+
+footer {
+    display: flex;
+}
+
+.logo2 {
+    width: 100px;
+    line-height: 100px;
+    background-color: rgb(61, 131, 61);
+    text-align: center;
+    color: white;
+    font-size: 1.8rem;
+}
+
+.menu2,
+.copy {
+    width: 800px;
+    line-height: 50px;
+    text-align: center;
+    color: white;
+}
+
+.menu2 {
+    background-color: rgb(63, 179, 92);
+}
+
+.copy {
+    background-color: darkcyan;
+}
